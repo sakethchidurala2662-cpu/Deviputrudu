@@ -1,0 +1,6 @@
+# Videos are too large for git: keep the folders, not their contents
+input/*
+output/*
+!input/.gitkeep
+!output/.gitkeep
+__pycache__/
